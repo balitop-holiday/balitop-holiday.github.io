@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bali Top Holiday - Inquiry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* FONT UPDATED TO POPPINS */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #000;
+            color: #fff;
+            /* BACKGROUND UPDATED TO LEMPUYANG TEMPLE AS PER INSTRUCTION */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)), 
+                              url('https://images.unsplash.com/photo-1577717903315-1691ae25ab3f?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .glass-card {
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .cta-gradient {
+            background: linear-gradient(90deg, #F59E0B, #EF4444);
+        }
+        .intl-gradient {
+            background: linear-gradient(90deg, #1e40af, #3b82f6);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-6 sm:p-12 pb-32">
+
+    <!-- Profile Section -->
+    <div class="w-full max-w-md text-center mb-8">
+        <div class="relative w-28 h-28 mx-auto mb-4">
+            <!-- CONTAINER LOGO -->
+            <div class="w-full h-full rounded-full overflow-hidden border-2 border-yellow-500 shadow-lg bg-white flex items-center justify-center p-0.5">
+                <img src="https://www.balitopholiday.com/wp-content/uploads/2025/10/logo-bali-top-holiday-terbaru-versi-PNG-copy.png" 
+                     alt="Bali Top Holiday Logo" 
+                     class="w-full h-full object-contain rounded-full"
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="hidden w-full h-full items-center justify-center bg-white text-orange-600 font-bold text-xl">BTH</div>
+            </div>
+            <!-- Status Online Indicator -->
+            <div class="absolute bottom-1 right-1 bg-green-500 w-6 h-6 rounded-full border-4 border-black"></div>
+        </div>
+        <h1 class="text-2xl font-bold tracking-tight text-balance shadow-black">Bali Top Holiday</h1>
+        <p class="text-gray-300 text-sm mt-1 font-medium tracking-wide">Legal Travel Agent • @balitopholiday</p>
+    </div>
+
+    <!-- Value Proposition -->
+    <div class="w-full max-w-md glass-card rounded-2xl p-6 mb-8">
+        <h2 class="text-lg font-semibold mb-4 text-yellow-500 text-center text-balance">Kenapa Harus Bareng Bali Top Holiday?</h2>
+        <ul class="text-sm text-gray-300 grid grid-cols-1 gap-4">
+            <li class="flex items-start">
+                <div class="bg-yellow-500/20 p-1 rounded-full mr-3 flex-shrink-0">
+                    <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <span><b class="text-white">Berpengalaman:</b> Handle client WNI & WNA selama <b class="text-yellow-500">17 Tahun.</b></span>
+            </li>
+            <li class="flex items-start">
+                <div class="bg-yellow-500/20 p-1 rounded-full mr-3 flex-shrink-0">
+                    <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <span><b class="text-white">Bisa Custom Trip:</b> Atur jadwal sesukamu tanpa kaku.</span>
+            </li>
+            <li class="flex items-start">
+                <div class="bg-yellow-500/20 p-1 rounded-full mr-3 flex-shrink-0">
+                    <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <span><b class="text-white">No Hidden Cost:</b> Harga jujur dan transparan dari awal.</span>
+            </li>
+            <li class="flex items-start">
+                <div class="bg-yellow-500/20 p-1 rounded-full mr-3 flex-shrink-0">
+                    <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <span><b class="text-white">Legal & Aman:</b> Izin resmi terdaftar, bukan abal-abal.</span>
+            </li>
+            <li class="flex items-start">
+                <div class="bg-yellow-500/20 p-1 rounded-full mr-3 flex-shrink-0">
+                    <svg class="w-4 h-4 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <span><b class="text-white">Private Trip:</b> Nikmati liburan tanpa campur orang asing.</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Primary CTA Section -->
+    <div class="w-full max-w-md space-y-4">
+        
+        <!-- MAIN CTA: BALI -->
+        <a id="wa-button" href="https://wa.me/6281236727210?text=Halo%2C%20mau%20tanya%20paket%20tour%20bali%20dong" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="w-full py-4 rounded-xl font-bold text-lg cta-gradient shadow-lg shadow-orange-900/40 hover:scale-[1.02] active:scale-[0.98] transition-all flex flex-col items-center justify-center text-white uppercase decoration-none leading-tight text-center">
+            <span>Konsultasi Trip Bali</span>
+            <span class="text-[10px] font-normal opacity-90">(YUK TANYA AJA !)</span>
+        </a>
+
+        <!-- NEW CTA: INTERNATIONAL -->
+        <a href="https://wa.me/6282147834120?text=Hai%20Kak%2C%20Mau%20tanya%20paket%20luar%20negeri%20dong" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="w-full py-4 rounded-xl font-bold text-lg intl-gradient shadow-lg shadow-blue-900/40 hover:scale-[1.02] active:scale-[0.98] transition-all flex flex-col items-center justify-center text-white uppercase decoration-none leading-tight text-center">
+            <span>Paket Luar Negeri</span>
+            <span class="text-[10px] font-normal opacity-90">Malaysia • Singapura • Thailand</span>
+        </a>
+
+        <!-- LINKS -->
+        <div class="grid grid-cols-2 gap-3">
+            <a href="https://www.balitopholiday.com/kategori/paket-tour-3-hari/" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="glass-card p-4 rounded-xl text-center text-xs font-semibold hover:bg-white/10 transition-colors border border-white/5">
+                Paket Reguler 3H 2M
+            </a>
+            <a href="https://www.balitopholiday.com/kategori/paket-tour-4-hari/" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               class="glass-card p-4 rounded-xl text-center text-xs font-semibold hover:bg-white/10 transition-colors border border-white/5">
+                Paket Reguler 4H 3M
+            </a>
+        </div>
+
+        <!-- CATEGORIES -->
+        <a href="https://www.balitopholiday.com/kategori/group-3-hari/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="block glass-card p-4 rounded-xl text-center font-semibold hover:bg-white/10 transition-colors border border-white/5 leading-tight text-center">
+            <span class="text-xs sm:text-sm block text-white">Paket Tour Group 3 Hari 2 Malam</span>
+            <span class="text-[10px] font-normal text-gray-400">Cocok Untuk Liburan Tim Kamu !</span>
+        </a>
+
+        <a href="https://www.balitopholiday.com/kategori/honeymoon-3-hari/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="block glass-card p-4 rounded-xl text-center font-semibold hover:bg-white/10 transition-colors border border-white/5 leading-tight text-center">
+            <span class="text-xs sm:text-sm block text-white">Paket Honeymoon 3 Hari 2 Malam</span>
+            <span class="text-[10px] font-normal text-gray-400">Explore Bali Sama Tercinta</span>
+        </a>
+
+        <a href="https://www.balitopholiday.com/kategori/paket-keluarga-3-hari/" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="block glass-card p-4 rounded-xl text-center font-semibold hover:bg-white/10 transition-colors border border-white/5 leading-tight text-center">
+            <span class="text-xs sm:text-sm block text-white">Paket Keluarga 3 Hari 2 Malam</span>
+            <span class="text-[10px] font-normal text-gray-400">Keliling Bali Bareng Keluarga !</span>
+        </a>
+        
+        <a href="https://www.google.com/maps/place/Bali+Top+Holiday+Tour+%26+Travel+-+Paket+Tour+Bali+Hemat/@-8.6982061,115.2397187,17z/data=!4m8!3m7!1s0x2dd24498a3e95b65:0xf49f5216df6f7eea!8m2!3d-8.6982114!4d115.2422936!9m1!1b1!16s%2Fg%2F11b5wjzhp7?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+           target="_blank"
+           rel="noopener noreferrer"
+           class="block glass-card p-4 rounded-xl text-center font-semibold hover:bg-white/10 transition-colors flex items-center justify-center gap-2 border border-yellow-500/30">
+            <svg class="w-5 h-5 text-yellow-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/></svg>
+            <span class="text-sm text-white">Buka Link Google Maps Review</span>
+        </a>
+    </div>
+
+    <!-- Footer Socials -->
+    <div class="mt-12 flex gap-6 text-gray-400">
+        <a href="https://www.instagram.com/balitopholiday/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors text-xs flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-width="2"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" stroke-width="2"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke-width="2"></line></svg>
+            Instagram
+        </a>
+        <a href="https://www.tiktok.com/@balitopholiday" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors text-xs flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.04-.1z"></path></svg>
+            TikTok
+        </a>
+        <a href="https://www.balitopholiday.com/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors text-xs flex items-center gap-1.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            Website
+        </a>
+    </div>
+
+    <p class="mt-8 text-[10px] text-gray-500 uppercase tracking-widest text-center">PT. SRI GANESHA SUKSES MAKMUR • DEVELOPED BY BALI TOP HOLIDAY</p>
+
+</body>
+</html>
